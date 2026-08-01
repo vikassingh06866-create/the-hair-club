@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Hair Club | Luxury Salon & Spa</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="logo">
+        <span class="logo-text">THE HAIR CLUB</span>
+        <span class="logo-sub">LUXURY SALON</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#gallery" class="nav-link">Gallery</a></li>
+        <li><a href="#pricing" class="nav-link">Price List</a></li>
+        <li><a href="#reviews" class="nav-link">Reviews</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <button class="btn btn-gold open-modal-btn">Book Appointment</button>
+      <div class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <span class="gold-subtitle reveal">HAIR • BEAUTY • REFINEMENT</span>
+      <h1 class="reveal">Elegance is an Attitude</h1>
+      <p class="reveal">Experience bespoke hair styling and premium aesthetic treatments crafted by elite hair artisans.</p>
+      <div class="hero-btns reveal">
+        <button class="btn btn-gold open-modal-btn">Reserve Your Visit</button>
+        <a href="#services" class="btn btn-outline">Explore Services</a>
+      </div>
+    </div>
+    <a href="#services" class="scroll-down">
+      <i class="fas fa-chevron-down"></i>
+    </a>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="section">
+    <div class="container">
+      <div class="section-header text-center reveal">
+        <span class="gold-subtitle">OUR EXPERTISE</span>
+        <h2>Signature Services</h2>
+        <div class="divider"></div>
+      </div>
+      <div class="services-grid">
+        <div class="service-card reveal">
+          <div class="service-icon"><i class="fas fa-cut"></i></div>
+          <h3>Hairstyling & Cuts</h3>
+          <p>Precision haircuts tailored to your facial structure, lifestyle, and personal aesthetics by master stylists.</p>
+          <a href="#pricing" class="card-link">View Pricing →</a>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-icon"><i class="fas fa-paint-brush"></i></div>
+          <h3>Artisanal Hair Color</h3>
+          <p>Custom Balayage, Ombré, Highlights, and root touch-ups using ammonia-free, luxury European dyes.</p>
+          <a href="#pricing" class="card-link">View Pricing →</a>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-icon"><i class="fas fa-spa"></i></div>
+          <h3>Keratin & Treatments</h3>
+          <p>Restorative therapies including Keratin smoothing, Olaplex bond repair, and deep scalp spa rituals.</p>
+          <a href="#pricing" class="card-link">View Pricing →</a>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-icon"><i class="fas fa-gem"></i></div>
+          <h3>Bridal & Couture</h3>
+          <p>Comprehensive bridal hair and makeup consultations designed to make you radiant on your special day.</p>
+          <a href="#pricing" class="card-link">View Pricing →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section id="gallery" class="section bg-darker">
+    <div class="container">
+      <div class="section-header text-center reveal">
+        <span class="gold-subtitle">PORTFOLIO</span>
+        <h2>Lookbook & Salon Atmosphere</h2>
+        <div class="divider"></div>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item reveal">
+          <img src="images/salon1.jpg.webp" alt="Salon Photo 2">
+          <div class="gallery-overlay">
+            <h4>Dimensional Balayage</h4>
+            <p>Color & Styling</p>
+          </div>
+        </div>
+        <div class="gallery-item reveal">
+          <img src="images/salon2.jpg.webp" alt="Salon Photo 3">
+          <div class="gallery-overlay">
+            <h4>VIP Styling Suite</h4>
+            <p>Interior Experience</p>
+          </div>
+        </div>
+        <div class="gallery-item reveal">
+          <img src="images/salon3.jpg.webp" alt="Salon Photo 4">
+          <div class="gallery-overlay">
+            <h4>Precision Bob Cut</h4>
+            <p>Hairstyling</p>
+          </div>
+        </div>
+        <div class="gallery-item reveal">
+          <img src="images/salon4.jpg.webp" alt="Salon Photo 5">
+          <div class="gallery-overlay">
+            <h4>Gentlemen's Grooming</h4>
+            <p>Barbering</p>
+          </div>
+        </div>
+        <div class="gallery-item reveal">
+          <img src="images/salon5.jpg.webp" alt="Salon Photo 6">
+          <div class="gallery-overlay">
+            <h4>Restorative Hair Spa</h4>
+            <p>Treatments</p>
+          </div>
+        </div>
+        <div class="gallery-item reveal">
+          <img src="images/salon6.jpg.webp" alt="Bridal Styling">
+          <div class="gallery-overlay">
+            <h4>Bridal Updo</h4>
+            <p>Couture Events</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Price List Section -->
+  <section id="pricing" class="section">
+    <div class="container">
+      <div class="section-header text-center reveal">
+        <span class="gold-subtitle">TRANSPARENT LUXURY</span>
+        <h2>Menu & Pricing</h2>
+        <div class="divider"></div>
+      </div>
+
+      <!-- Pricing Tabs -->
+      <div class="price-tabs reveal">
+        <button class="price-tab-btn active" data-tab="hair">Hair Styling</button>
+        <button class="price-tab-btn" data-tab="color">Coloring</button>
+        <button class="price-tab-btn" data-tab="treatment">Treatments</button>
+      </div>
+
+      <!-- Tab Contents -->
+      <div class="price-content-wrapper reveal">
+        <!-- Hair Tab -->
+        <div class="price-tab-content active" id="hair">
+          <div class="price-grid">
+            <div class="price-item">
+              <div class="price-header">
+                <span class="item-title">Master Stylist Haircut</span>
+                <span class="price-dots"></span>
+                <span class="item-price">₹2,500</span>
+              </div>
+              <p class="item-desc">Includes head massage, wash, custom cut, and blow-dry styling.</p>
+            </div>
+            <div class="price-item">
+              <div class="price-header">
+                <span class="item-title">Blowdry & Signature Styling</span>
+                <span class="price-dots"></span>
+                <span class="item-price">₹1,800</span>
+              </div>
+              <p class="item-desc">Luxury wash followed by custom sleek or wavy styling.</p>
+            </div>
+            <div class="price-item">
+              <div class="price-header">
+                <span class="item-title">Gentlemen's Royal Grooming</span>
+                <span class="price-dots"></span>
+                <span class="item-price">₹1,500</span>
+              </div>
+              <p class="item-desc">Precision cut, hot towel beard trim, and invigorating head massage.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Color Tab -->
+        <div class="price-tab-content" id="color">
+          <div class="price-grid">
+            <div class="price-item">
+              <div class="price-header">
+                <span class="item-title">Signature Balayage / Ombré</span>
+                <span class="price-dots"></span>
+                <span class="item-price">₹8,500+</span>
+              </div>
+              <p class="item-desc">Hand-painted highlights with customized glossing toner treatment.</p>
+            </div>
+            <div class="price-item">
+              <div class="price-header">
+                <span class="item-title">Global Hair Color</span>
+                <span class="price-dots"></span>
+                <span class="item-price">₹4,500+</span>
+              </div>
+              <p class="item-desc">Full coverage using premium, protective nourishing colorants.</p>
+            </div>
+            <div class="price-item">
+              <div class="price-header">
+                <span class="item-title">Root Touch Up</span>
+                <span class="price-dots"></span>
+                <span class="item-price">₹2,200</span>
+              </div>
+              <p class="item-desc">Precision grey coverage or regrowth color touch-up.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Treatment Tab -->
+        <div class="price-tab-content" id="treatment">
+          <div class="price-grid">
+            <div class="price-item">
+              <div class="price-header">
+                <span class="item-title">Keratin Smoothing Treatment</span>
+                <span class="price-dots"></span>
+                <span class="item-price">₹7,000+</span>
+              </div>
+              <p class="item-desc">Eliminates frizz and repairs damaged cuticle structure for up to 5 months.</p>
+            </div>
+            <div class="price-item">
+              <div class="price-header">
+                <span class="item-title">Olaplex Structural Repair</span>
+                <span class="price-dots"></span>
+                <span class="item-price">₹3,500</span>
+              </div>
+              <p class="item-desc">Rebuilds broken hair bonds damaged by chemical treatments or heat.</p>
+            </div>
+            <div class="price-item">
+              <div class="price-header">
+                <span class="item-title">Luxury Caviar Scalp Spa</span>
+                <span class="price-dots"></span>
+                <span class="item-price">₹3,000</span>
+              </div>
+              <p class="item-desc">Detoxifying and deep-moisturizing scalp therapy for hair growth.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="text-center mt-4 reveal">
+        <button class="btn btn-gold open-modal-btn">Book Custom Service</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews Section -->
+  <section id="reviews" class="section bg-darker">
+    <div class="container">
+      <div class="section-header text-center reveal">
+        <span class="gold-subtitle">CLIENT TESTIMONIALS</span>
+        <h2>Words of Appreciation</h2>
+        <div class="divider"></div>
+      </div>
+      <div class="reviews-grid">
+        <div class="review-card reveal">
+          <div class="stars">★★★★★</div>
+          <p>"The Hair Club offers an extraordinary experience. My Balayage came out better than I could have imagined. The attention to detail is unmatched!"</p>
+          <div class="client-info">
+            <h4>Ananya Sharma</h4>
+            <span>Regular Client</span>
+          </div>
+        </div>
+        <div class="review-card reveal">
+          <div class="stars">★★★★★</div>
+          <p>"The ambiance, the staff, and the hygiene levels are 10/10. Easily the finest luxury salon experience in the city. Worth every single rupee."</p>
+          <div class="client-info">
+            <h4>Rohan Kapoor</h4>
+            <span>VIP Member</span>
+          </div>
+        </div>
+        <div class="review-card reveal">
+          <div class="stars">★★★★★</div>
+          <p>"Booked them for my bridal hair setup. The team was punctual, creative, and made me feel like royalty. Highly recommended!"</p>
+          <div class="client-info">
+            <h4>Priya Malhotra</h4>
+            <span>Bride</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Map Section -->
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="section-header text-center reveal">
+        <span class="gold-subtitle">GET IN TOUCH</span>
+        <h2>Visit Our Salon</h2>
+        <div class="divider"></div>
+      </div>
+      <div class="contact-wrapper">
+        <div class="contact-details reveal">
+          <div class="contact-info-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <div>
+              <h4>Location</h4>
+              <p>The hair club, Agra Rd, near shani mandir, Gopal Puri, Aligarh, Uttar Pradesh 202001</p>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <i class="fas fa-phone-alt"></i>
+            <div>
+              <h4>Call Us</h4>
+              <p>+91 98765 43210</p>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <i class="fas fa-envelope"></i>
+            <div>
+              <h4>Email Us</h4>
+              <p>concierge@thehairclub.com</p>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <i class="fas fa-clock"></i>
+            <div>
+              <h4>Hours</h4>
+              <p>Tue - Sun: 10:00 AM - 8:00 PM<br>Monday: Closed</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="map-container reveal">
+    <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3526.9701373283588!2d78.07118447436498!3d27.872187676088483!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3974a31883019e2d%3A0x7c24e816bd872df0!2sThe%20Hair%20Club!5e0!3m2!1sen!2sin!4v1785595167573!5m2!1sen!2sin"
+        width="100%"
+        height="100%"
+        style="border:0;"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="strict-origin-when-cross-origin">
+    </iframe>
+</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-col">
+        <a href="#home" class="logo">
+          <span class="logo-text">THE HAIR CLUB</span>
+        </a>
+        <p>Providing exceptional hair, skin, and wellness treatments with uncompromising luxury standards.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Follow Us</h4>
+        <div class="social-links">
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+          <a href="#"><i class="fab fa-pinterest"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 The Hair Club Luxury Salon. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/919876543210?text=Hi%2C%20I%20would%20like%20to%20book%20an%20appointment%20at%20The%20Hair%20Club." class="whatsapp-btn" target="_blank" aria-label="Chat on WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <!-- Booking Modal -->
+  <div class="modal-overlay" id="bookingModal">
+    <div class="modal-content">
+      <button class="close-modal-btn" id="closeModal">&times;</button>
+      <div class="modal-header">
+        <span class="gold-subtitle">RESERVE YOUR VISIT</span>
+        <h2>Book Appointment</h2>
+      </div>
+      <form id="appointmentForm">
+        <div class="form-group">
+          <input type="text" id="name" required placeholder="Full Name">
+        </div>
+        <div class="form-group">
+          <input type="tel" id="phone" required placeholder="Phone Number">
+        </div>
+        <div class="form-group">
+          <select id="service" required>
+            <option value="" disabled selected>Select Preferred Service</option>
+            <option value="Haircut">Hairstyling & Cut</option>
+            <option value="Coloring">Hair Coloring / Balayage</option>
+            <option value="Treatment">Keratin / Olaplex Treatment</option>
+            <option value="Bridal">Bridal Consultation</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <input type="date" id="date" required>
+          </div>
+          <div class="form-group">
+            <input type="time" id="time" required>
+          </div>
+        </div>
+        <button type="submit" class="btn btn-gold btn-full">Confirm Booking Request</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
